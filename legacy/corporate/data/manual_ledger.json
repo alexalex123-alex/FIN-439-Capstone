@@ -1,0 +1,207 @@
+[
+  {
+    "input": "products",
+    "value": 307003,
+    "units": "USD millions",
+    "source": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+    "printed_page": 22,
+    "filed": "2025-10-31",
+    "fiscal_date": "2025-09-27",
+    "checked": "2026-10-13",
+    "label": "Reported fact; PPE depreciation is rounded/approximate"
+  },
+  {
+    "input": "services",
+    "value": 109158,
+    "units": "USD millions",
+    "source": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+    "printed_page": 22,
+    "filed": "2025-10-31",
+    "fiscal_date": "2025-09-27",
+    "checked": "2026-10-13",
+    "label": "Reported fact; PPE depreciation is rounded/approximate"
+  },
+  {
+    "input": "products_gp",
+    "value": 112887,
+    "units": "USD millions",
+    "source": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+    "printed_page": 24,
+    "filed": "2025-10-31",
+    "fiscal_date": "2025-09-27",
+    "checked": "2026-10-13",
+    "label": "Reported fact; PPE depreciation is rounded/approximate"
+  },
+  {
+    "input": "services_gp",
+    "value": 82314,
+    "units": "USD millions",
+    "source": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+    "printed_page": 24,
+    "filed": "2025-10-31",
+    "fiscal_date": "2025-09-27",
+    "checked": "2026-10-13",
+    "label": "Reported fact; PPE depreciation is rounded/approximate"
+  },
+  {
+    "input": "iphone",
+    "value": 209586,
+    "units": "USD millions",
+    "source": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+    "printed_page": 22,
+    "filed": "2025-10-31",
+    "fiscal_date": "2025-09-27",
+    "checked": "2026-10-13",
+    "label": "Reported fact; PPE depreciation is rounded/approximate"
+  },
+  {
+    "input": "mac",
+    "value": 33708,
+    "units": "USD millions",
+    "source": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+    "printed_page": 22,
+    "filed": "2025-10-31",
+    "fiscal_date": "2025-09-27",
+    "checked": "2026-10-13",
+    "label": "Reported fact; PPE depreciation is rounded/approximate"
+  },
+  {
+    "input": "ipad",
+    "value": 28023,
+    "units": "USD millions",
+    "source": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+    "printed_page": 22,
+    "filed": "2025-10-31",
+    "fiscal_date": "2025-09-27",
+    "checked": "2026-10-13",
+    "label": "Reported fact; PPE depreciation is rounded/approximate"
+  },
+  {
+    "input": "wearables",
+    "value": 35686,
+    "units": "USD millions",
+    "source": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+    "printed_page": 22,
+    "filed": "2025-10-31",
+    "fiscal_date": "2025-09-27",
+    "checked": "2026-10-13",
+    "label": "Reported fact; PPE depreciation is rounded/approximate"
+  },
+  {
+    "input": "tax_payable_2025",
+    "value": 13016,
+    "units": "USD millions",
+    "source": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+    "printed_page": 40,
+    "filed": "2025-10-31",
+    "fiscal_date": "2025-09-27",
+    "checked": "2026-10-13",
+    "label": "Reported fact; PPE depreciation is rounded/approximate"
+  },
+  {
+    "input": "tax_payable_2024",
+    "value": 26601,
+    "units": "USD millions",
+    "source": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+    "printed_page": 40,
+    "filed": "2025-10-31",
+    "fiscal_date": "2024-09-28",
+    "checked": "2026-10-13",
+    "label": "Reported fact; PPE depreciation is rounded/approximate"
+  },
+  {
+    "input": "state_aid_tax_benefit_2025",
+    "value": -486,
+    "units": "USD millions",
+    "source": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+    "printed_page": 41,
+    "filed": "2025-10-31",
+    "fiscal_date": "2025-09-27",
+    "checked": "2026-10-13",
+    "label": "Reported fact; PPE depreciation is rounded/approximate"
+  },
+  {
+    "input": "valuation_allowance_charge_2025",
+    "value": 2091,
+    "units": "USD millions",
+    "source": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+    "printed_page": 41,
+    "filed": "2025-10-31",
+    "fiscal_date": "2025-09-27",
+    "checked": "2026-10-13",
+    "label": "Reported fact; PPE depreciation is rounded/approximate"
+  },
+  {
+    "input": "state_aid_tax_charge_2024",
+    "value": 10246,
+    "units": "USD millions",
+    "source": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+    "printed_page": 41,
+    "filed": "2025-10-31",
+    "fiscal_date": "2024-09-28",
+    "checked": "2026-10-13",
+    "label": "Reported fact; PPE depreciation is rounded/approximate"
+  },
+  {
+    "input": "approx_ppe_depreciation_2025",
+    "value": 8000,
+    "units": "USD millions",
+    "source": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+    "printed_page": 39,
+    "filed": "2025-10-31",
+    "fiscal_date": "2025-09-27",
+    "checked": "2026-10-13",
+    "label": "Reported fact; PPE depreciation is rounded/approximate"
+  },
+  {
+    "input": "net_other_2025",
+    "value": -321,
+    "units": "USD millions",
+    "source": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+    "printed_page": 29,
+    "filed": "2025-10-31",
+    "fiscal_date": "2025-09-27",
+    "checked": "2026-10-13",
+    "label": "Reported fact; PPE depreciation is rounded/approximate"
+  },
+  {
+    "input": "AAPL_unadjusted_close",
+    "value": 270.37,
+    "units": "USD/share",
+    "source": "https://finance.yahoo.com/quote/AAPL/history/",
+    "market_as_of": "2025-10-31",
+    "checked": "2026-10-13",
+    "raw_file": "AAPL_daily.json",
+    "label": "Unadjusted close; not adjusted return price"
+  },
+  {
+    "input": "MSFT_unadjusted_close",
+    "value": 517.81,
+    "units": "USD/share",
+    "source": "https://finance.yahoo.com/quote/MSFT/history/",
+    "market_as_of": "2025-10-31",
+    "checked": "2026-10-13",
+    "raw_file": "MSFT_prices.json",
+    "label": "Unadjusted close; not adjusted return price"
+  },
+  {
+    "input": "GOOGL_unadjusted_close",
+    "value": 281.19,
+    "units": "USD/share",
+    "source": "https://finance.yahoo.com/quote/GOOGL/history/",
+    "market_as_of": "2025-10-31",
+    "checked": "2026-10-13",
+    "raw_file": "GOOGL_prices.json",
+    "label": "Unadjusted close; not adjusted return price"
+  },
+  {
+    "input": "10yr_risk_free_proxy",
+    "value": 0.0411,
+    "units": "fraction; 4.11 percent",
+    "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=202510",
+    "market_as_of": "2025-10-31",
+    "checked": "2026-10-13",
+    "raw_file": "treasury_oct2025.html",
+    "label": "Treasury 10-year par yield; rate proxy"
+  }
+]

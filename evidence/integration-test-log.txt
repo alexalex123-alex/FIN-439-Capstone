@@ -1,0 +1,25 @@
+test_http_400_body_is_saved_and_key_redacted (test_ai_api_capture.ApiEvidenceTests.test_http_400_body_is_saved_and_key_redacted) ... ok
+test_rejected_original_and_corrected_response_are_both_preserved (test_ai_api_capture.ApiEvidenceTests.test_rejected_original_and_corrected_response_are_both_preserved) ... ok
+test_two_invalid_responses_stop_without_acceptance (test_ai_api_capture.ApiEvidenceTests.test_two_invalid_responses_stop_without_acceptance) ... ok
+test_valid_response_is_saved_without_secret (test_ai_api_capture.ApiEvidenceTests.test_valid_response_is_saved_without_secret) ... ok
+test_ai_hallucinated_quote_rejected (test_integration.IntegrationTests.test_ai_hallucinated_quote_rejected) ... ok
+test_ai_prompt_replay_rejected (test_integration.IntegrationTests.test_ai_prompt_replay_rejected) ... ok
+test_investment_demand_contradicts_corporate_gate (test_integration.IntegrationTests.test_investment_demand_contradicts_corporate_gate) ... ok
+test_missing_analyst_review_blocks_ai (test_integration.IntegrationTests.test_missing_analyst_review_blocks_ai) ... ok
+test_shared_dates_block_contemporaneous_use (test_integration.IntegrationTests.test_shared_dates_block_contemporaneous_use) ... ok
+test_shared_price_corruption_fails_closed (test_integration.IntegrationTests.test_shared_price_corruption_fails_closed) ... ok
+test_synthetic_cheap_price_uses_material_corporate_input (test_integration.IntegrationTests.test_synthetic_cheap_price_uses_material_corporate_input) ... ok
+test_total_funding_and_risk_bound (test_integration.IntegrationTests.test_total_funding_and_risk_bound) ... ok
+test_valuation_reaches_allocation_gate (test_integration.IntegrationTests.test_valuation_reaches_allocation_gate) ... ok
+test_web_routes_validation_and_unknown_path (test_integration.IntegrationTests.test_web_routes_validation_and_unknown_path) ... 127.0.0.1 - - [09/Dec/2026 13:06:15] "GET /api HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 13:06:15] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 13:06:15] "GET /?price=nan HTTP/1.1" 400 -
+127.0.0.1 - - [09/Dec/2026 13:06:15] "GET /?unknown=1 HTTP/1.1" 400 -
+127.0.0.1 - - [09/Dec/2026 13:06:15] "GET /?price=50&price=60 HTTP/1.1" 400 -
+127.0.0.1 - - [09/Dec/2026 13:06:15] "GET /not-a-file HTTP/1.1" 404 -
+ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.807s
+
+OK

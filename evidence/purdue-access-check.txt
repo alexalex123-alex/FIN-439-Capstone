@@ -1,0 +1,2 @@
+2026-12-08: GENAI_API_KEY not configured; no authenticated API call attempted.
+No API outage or authenticated response is claimed.

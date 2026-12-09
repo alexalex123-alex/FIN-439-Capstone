@@ -1,0 +1,21 @@
+{
+  "base": {
+    "requested_aapl_weight": 0.05,
+    "corporate_entry_gate": false,
+    "accepted_aapl_research_weight": 0.0,
+    "core_modeled_pass": true
+  },
+  "date_failure": {
+    "date_compatibility": false,
+    "market_price_matches_corporate_anchor": true,
+    "source_gap_days": 365,
+    "source_gap_tolerance_days": 31
+  },
+  "synthetic_price_test": {
+    "price_usd_per_share": 50,
+    "corporate_entry_gate": true,
+    "accepted_aapl_research_weight": 0.05,
+    "live_aapl_weight": 0.0
+  },
+  "locked_record": "NOT the human AI-off experiment; routine AI-assisted tests already executed"
+}

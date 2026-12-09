@@ -1,0 +1,25 @@
+```json
+{
+  "summary": "The research files represent two distinct analytical workstreams: a single-stock equity valuation (AAPL) and a portfolio management framework (Northbridge). While the AAPL valuation could theoretically inform a single-stock component within the investment research's proposed holdings, the sources currently lack a unified framework for integrating individual equity fair values into the broader portfolio stress tests and CPI-linked objectives. The investment source currently notes that mandate evidence is incomplete, which limits the ability to assess how any single-stock data would impact the overall portfolio risk/return profile.",
+  "issues": [
+    {
+      "source_id": "corporate",
+      "quote": "**$72-$205/share**, against **$270.37** historical close.",
+      "inference": "The corporate research provides specific valuation ranges for AAPL, but these are currently isolated from the investment research's portfolio construction logic.",
+      "severity": "caution"
+    },
+    {
+      "source_id": "investment",
+      "quote": "All full-adoption verdicts remain FAIL while mandate evidence is incomplete.",
+      "inference": "The investment research is currently in a state of incomplete mandate evidence, which prevents a verified assessment of how new equity data would integrate into the proposed portfolio.",
+      "severity": "caution"
+    },
+    {
+      "source_id": "investment",
+      "quote": "The objective is CPI + 3% net over five years; 5.5% nominal is only a proxy.",
+      "inference": "The investment mandate is driven by inflation-adjusted returns, creating a different performance benchmark than the pure equity growth focus of the corporate research.",
+      "severity": "caution"
+    }
+  ]
+}
+```

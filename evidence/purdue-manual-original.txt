@@ -1,0 +1,25 @@
+```json
+{
+  "summary": "The inherited research cannot support a joint decision. The corporate research focuses on a specific equity valuation (AAPL) for a 3-5 year horizon, whereas the investment research focuses on portfolio mandate testing and CPI-linked objectives for Northbridge Investment Management. There is no overlap in asset class, objective, or mandate; one is a single-stock valuation exercise and the other is a multi-asset portfolio construction and rule-testing framework.",
+  "issues": [
+    {
+      "source_id": "corporate",
+      "quote": "Proposed action: watch / defer; no position. October 31, 2025 valuation, USD, common equity, proposed 3-5 year horizon.",
+      "inference": "The corporate mandate is restricted to a single-stock common equity valuation for AAPL, which does not provide the multi-asset or portfolio-level data required for investment management decisions.",
+      "severity": "block"
+    },
+    {
+      "source_id": "investment",
+      "quote": "The objective is CPI + 3% net over five years; 5.5% nominal is only a proxy. Annual volatility limit 8%, minimum-volatility selection, hypothetical starting holdings and single-rebalance turnover screen are explicit research proposals, not client approvals.",
+      "inference": "The investment research is governed by a macro-linked mandate (CPI + 3%) and specific volatility/turnover constraints that are irrelevant to the individual equity valuation provided in the corporate source.",
+      "severity": "block"
+    },
+    {
+      "source_id": "investment",
+      "quote": "All full-adoption verdicts remain FAIL while mandate evidence is incomplete.",
+      "inference": "The investment research itself indicates an incomplete evidence state regarding its specific mandate, preventing any synthesis with external corporate research.",
+      "severity": "caution"
+    }
+  ]
+}
+```

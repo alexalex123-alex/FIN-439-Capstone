@@ -1,0 +1,19 @@
+test_articulation_all_cases_and_stresses (test_model.FinancialTests.test_articulation_all_cases_and_stresses) ... ok
+test_base_against_independent_filing (test_model.FinancialTests.test_base_against_independent_filing) ... ok
+test_boundaries (test_model.FinancialTests.test_boundaries) ... ok
+test_bridge (test_model.FinancialTests.test_bridge) ... ok
+test_cash_mutation_fails_loudly (test_model.FinancialTests.test_cash_mutation_fails_loudly) ... ok
+test_changed_input_direction (test_model.FinancialTests.test_changed_input_direction) ... ok
+test_course_known_answer (test_model.FinancialTests.test_course_known_answer) ... ok
+test_fcfe_contamination_fails (test_model.FinancialTests.test_fcfe_contamination_fails) ... ok
+test_highest_risk_tax_definition (test_model.FinancialTests.test_highest_risk_tax_definition) ... ok
+test_peer_definitions (test_model.FinancialTests.test_peer_definitions) ... ok
+test_reverse_solution (test_model.FinancialTests.test_reverse_solution) ... ok
+test_source_availability (test_model.FinancialTests.test_source_availability) ... ok
+test_stress_and_entry_decision (test_model.FinancialTests.test_stress_and_entry_decision) ... ok
+test_wacc_growth_monotonicity (test_model.FinancialTests.test_wacc_growth_monotonicity) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.038s
+
+OK

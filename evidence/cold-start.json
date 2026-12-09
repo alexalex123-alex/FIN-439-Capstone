@@ -1,0 +1,23 @@
+{
+  "checked_utc": "2026-12-09T18:06:18.700501+00:00",
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "method": "Extract candidate ZIP to a new work folder; launch README command equivalent with a free port; request health, API and HTML; terminate only this check process.",
+  "no_pip_install": true,
+  "health": {
+    "status": "ok"
+  },
+  "api_status": "PASS",
+  "html_status": "PASS",
+  "clean_extract_start": "PASS",
+  "source_hashes": {
+    "app.py": "54a126bceb24df86042564ee4a1f09412150aa8f379ebecb49bc77526bb89ed0",
+    "engine.py": "ca458be28680a12b60ebd8f79846bc3837f50329c8123889e9d70ae4667d0f97",
+    "ai_review.py": "58c411e029f1fd04bcc851f0359199eee143eb6bbf0aeb21bd18fbe2de985662",
+    "locked_test.py": "d9cd866c82ca130bb5ba5bbf9c688f648a80bfb7ede268e5f34cbd056f177e5f",
+    "requirements.txt": "c9f8c74f868b8fdd13d8eb101f54f3c048a9bd0389c3a9280ea275dc6349905b"
+  },
+  "browser_observation": "Base renders; WACC step mismatch found and repaired; $50 synthetic Recalculate gives 5% research AAPL; Reset restores $270.37 and 0%; screenshot saved.",
+  "first_failure_and_resolution": "Browser numeric WACC step mismatch prevented form submission; changed step to any within server bounds. Final browser recalculation and reset passed.",
+  "credential_pattern_scan": "No matching token/private-key patterns in reviewed text files; not a substitute for final human review.",
+  "external_evidence": "Purdue manual fallback captured and review disposition accepted; human GitHub lock, videos and submission remain incomplete."
+}

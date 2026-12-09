@@ -1,0 +1,56 @@
+[
+  {
+    "file": "AAPL_companyfacts.json",
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+    "retrieved_utc": "2026-10-13T22:01:12.322522+00:00",
+    "sha256": "73a86c6aedc31f77cac2ea4df5f80f0b3bd7e6eb58bb4e01444fbedf3afb9c43"
+  },
+  {
+    "file": "MSFT_companyfacts.json",
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+    "retrieved_utc": "2026-10-13T22:01:12.741128+00:00",
+    "sha256": "f8aae2965b20ad0df44bdf7ccbedf797d275b6b8dc030154a7a311361bb7246f"
+  },
+  {
+    "file": "GOOGL_companyfacts.json",
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+    "retrieved_utc": "2026-10-13T22:01:13.139766+00:00",
+    "sha256": "a017f26ee88cb4a639d1c1ddb06d53b4afe22f0ac89cabec7cd67c88919fe1c5"
+  },
+  {
+    "file": "AAPL_prices.json",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?period1=1604102400&period2=1761955200&interval=1mo",
+    "retrieved_utc": "2026-10-13T22:01:13.453608+00:00",
+    "sha256": "d791045b2f92325647d0510a53c1ab4c33acfa5f3dc538d621c706c29adc18aa"
+  },
+  {
+    "file": "MSFT_prices.json",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?period1=1761782400&period2=1761955200&interval=1d",
+    "retrieved_utc": "2026-10-13T22:01:13.611515+00:00",
+    "sha256": "216a9752d728e0b3d91cb4ff5c3c7f579254b37446017dc8ddf4c2bb15df0a23"
+  },
+  {
+    "file": "GOOGL_prices.json",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?period1=1761782400&period2=1761955200&interval=1d",
+    "retrieved_utc": "2026-10-13T22:01:13.800801+00:00",
+    "sha256": "ee68717bffd41fa0a31f6fc588d5c9579bf4b977dcbf0d630e9a012999cd4a04"
+  },
+  {
+    "file": "SPY_prices.json",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?period1=1604102400&period2=1761955200&interval=1mo",
+    "retrieved_utc": "2026-10-13T22:01:13.956805+00:00",
+    "sha256": "29cbcc71d8074be0f48644a7a9464dc6e6386ed42e63a939fb85d9049aef1e81"
+  },
+  {
+    "file": "AAPL_daily.json",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?period1=1761782400&period2=1761955200&interval=1d",
+    "retrieved_utc": "2026-10-13T22:01:14.146212+00:00",
+    "sha256": "b933d09f8088614e7a6ee5cdf17bd07a91554672326b9efcc49c36e41065854f"
+  },
+  {
+    "file": "treasury_oct2025.html",
+    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=202510",
+    "retrieved_utc": "2026-10-13T22:01:31.177047+00:00",
+    "sha256": "13de4a8acb13d9ab862b55f8081a59196f16177b938cfef40d50737617fe6b6a"
+  }
+]

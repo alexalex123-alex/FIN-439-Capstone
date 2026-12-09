@@ -1,0 +1,12 @@
+{
+  "author": "Alex Schwanke 0035844070",
+  "authorship": "Human AI-off attestation; not independently verified",
+  "prepared_utc": "2026-12-09T18:17:16.323812+00:00",
+  "input": "requested_sleeve",
+  "old": 0.05,
+  "new": 0.02,
+  "units": "fraction of total portfolio",
+  "expected_direction": "I do think it will affect the valuation because a decreased weight in AAPL will decrease the risk and possibly meet the risk parameters. I think the allocation screen will accept 0%, and I do think the final recommendation will changer",
+  "reasoning": "I answered that in the previous question mostly, but my belief hinges on whether the other assets bring the portfolio risk down enough for AAPL to be viable in this portfolio and I am uncertain that they will",
+  "engine_sha256": "ca458be28680a12b60ebd8f79846bc3837f50329c8123889e9d70ae4667d0f97"
+}

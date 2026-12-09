@@ -1,0 +1,9 @@
+{
+  "route": "Purdue GenAI Studio API",
+  "endpoint": "https://genai.rcac.purdue.edu/api/chat/completions",
+  "requested_model": "gpt-oss:120b",
+  "http_status": 400,
+  "response_body_redacted": "Invalid HTTP request received.",
+  "retrieved_utc": "2026-12-09T18:00:18.020304+00:00",
+  "status": "HTTP request rejected; no model output accepted"
+}

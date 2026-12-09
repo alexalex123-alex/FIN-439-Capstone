@@ -1,0 +1,112 @@
+[
+  {
+    "file": "legacy/corporate/data/fact_ledger.json",
+    "sha256": "b1a685e74e8bdf45d07668850fc46f6e23b6678233435a19f81308f81d47deba",
+    "bytes": 29611
+  },
+  {
+    "file": "legacy/corporate/data/inputs.json",
+    "sha256": "1deec8f827956767cadbedb8605e4fa566dfea819ae5433fec60aba82e356da3",
+    "bytes": 3768
+  },
+  {
+    "file": "legacy/corporate/data/manual_ledger.json",
+    "sha256": "0aabef5acce6becee9711a4f327f2eebda09bf2f86a3cd7a77ee44f3669b9c3e",
+    "bytes": 7181
+  },
+  {
+    "file": "legacy/corporate/data/raw/AAPL_companyfacts.json",
+    "sha256": "73a86c6aedc31f77cac2ea4df5f80f0b3bd7e6eb58bb4e01444fbedf3afb9c43",
+    "bytes": 3789099
+  },
+  {
+    "file": "legacy/corporate/data/raw/AAPL_daily.json",
+    "sha256": "b933d09f8088614e7a6ee5cdf17bd07a91554672326b9efcc49c36e41065854f",
+    "bytes": 1405
+  },
+  {
+    "file": "legacy/corporate/data/raw/AAPL_prices.json",
+    "sha256": "d791045b2f92325647d0510a53c1ab4c33acfa5f3dc538d621c706c29adc18aa",
+    "bytes": 7753
+  },
+  {
+    "file": "legacy/corporate/data/raw/GOOGL_companyfacts.json",
+    "sha256": "a017f26ee88cb4a639d1c1ddb06d53b4afe22f0ac89cabec7cd67c88919fe1c5",
+    "bytes": 3164517
+  },
+  {
+    "file": "legacy/corporate/data/raw/GOOGL_prices.json",
+    "sha256": "ee68717bffd41fa0a31f6fc588d5c9579bf4b977dcbf0d630e9a012999cd4a04",
+    "bytes": 1402
+  },
+  {
+    "file": "legacy/corporate/data/raw/MSFT_companyfacts.json",
+    "sha256": "f8aae2965b20ad0df44bdf7ccbedf797d275b6b8dc030154a7a311361bb7246f",
+    "bytes": 4881196
+  },
+  {
+    "file": "legacy/corporate/data/raw/MSFT_prices.json",
+    "sha256": "216a9752d728e0b3d91cb4ff5c3c7f579254b37446017dc8ddf4c2bb15df0a23",
+    "bytes": 1420
+  },
+  {
+    "file": "legacy/corporate/data/raw/SPY_prices.json",
+    "sha256": "29cbcc71d8074be0f48644a7a9464dc6e6386ed42e63a939fb85d9049aef1e81",
+    "bytes": 7885
+  },
+  {
+    "file": "legacy/corporate/data/raw/treasury_oct2025.html",
+    "sha256": "13de4a8acb13d9ab862b55f8081a59196f16177b938cfef40d50737617fe6b6a",
+    "bytes": 258134
+  },
+  {
+    "file": "legacy/corporate/data/source_manifest.json",
+    "sha256": "faeb1c365dd7b6b1c21dc2cd3cc2d3d57535ca1862211f8e27d2fc3e4495ac6c",
+    "bytes": 2674
+  },
+  {
+    "file": "legacy/corporate/model.py",
+    "sha256": "004ebe2ce641c24a7b2fa0f6cebe2c76197d040404eb6cffabfabc21e7918efb",
+    "bytes": 14733
+  },
+  {
+    "file": "legacy/corporate/ORIGINAL-README.md",
+    "sha256": "8718e94bcb604dabc76d8017bbfcca0a6b21ccc440c10998dd260230d8e031cb",
+    "bytes": 5728
+  },
+  {
+    "file": "legacy/corporate/test_model.py",
+    "sha256": "66cb24a0a9d2ccf6f4d4f7a94d37afd4714d9aab75f8af14edbefefc5d96e3f1",
+    "bytes": 5207
+  },
+  {
+    "file": "legacy/investment/data/cpi-provenance.json",
+    "sha256": "78be5f6a96a8e855658952db022655c46fa2f585c8d8be7d85496270faa6672a",
+    "bytes": 347
+  },
+  {
+    "file": "legacy/investment/data/cpi-vintage.csv",
+    "sha256": "e17edb7f11b8717ddb569d5e91161e7f2372f4bff43028a8baa2772b34256edd",
+    "bytes": 17772
+  },
+  {
+    "file": "legacy/investment/ORIGINAL-README.md",
+    "sha256": "9b1817182e0938ae8981d4a6e27498db1c1497f30647775f92a0f2bdd3133c91",
+    "bytes": 4136
+  },
+  {
+    "file": "legacy/investment/portfolio.py",
+    "sha256": "f02c5720f64de3f39e72c4c7f24e1fe6fff8e05c742a870c8e62c1493a222bb3",
+    "bytes": 9779
+  },
+  {
+    "file": "legacy/investment/prices.csv",
+    "sha256": "1c8673b2fda28b8ba3245cfc3f4bd5108b290f0438f2f2c07da66abcc42739f2",
+    "bytes": 4144
+  },
+  {
+    "file": "legacy/investment/project2.py",
+    "sha256": "981619a8c4bc01274141d151e59e662a851760ef5d9fc900b2134e259b1aa8ed",
+    "bytes": 6252
+  }
+]

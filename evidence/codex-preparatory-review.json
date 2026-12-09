@@ -1,0 +1,24 @@
+{
+  "route": "Manual Codex response in this build; Purdue access not yet configured; fallback admissibility unconfirmed",
+  "model": "OpenAI Codex (GPT-6 agent); exact serving build not exposed",
+  "interaction_date": "2026-12-08",
+  "analyst_validated": false,
+  "prompt_sha256": "0867957a11385a3f08c321423585640649a14a35f5cac7106d42a1d80b567065",
+  "response": {
+    "summary": "The inherited work supports a transparent educational integration, but does not establish contemporaneous production readiness.",
+    "issues": [
+      {
+        "source_id": "corporate",
+        "quote": "October 31, 2025 valuation",
+        "inference": "The corporate evidence is an October 2025 valuation. Joining it to the investment component requires a common documented decision boundary; this does not make all educational integration invalid.",
+        "severity": "block"
+      },
+      {
+        "source_id": "investment",
+        "quote": "All full-adoption verdicts remain FAIL while mandate evidence is incomplete.",
+        "inference": "The investment engine explicitly withholds adoption while mandate evidence is incomplete. A numerical portfolio pass cannot be interpreted as permission to allocate real capital.",
+        "severity": "block"
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+Recorded December 9, 2026 from Alex's direct chat report.
+
+The user ran `py ai_review.py --purdue` after locally supplying a key.
+Execution reached json.loads(output) and validate_review, then raised:
+ValueError: Unsupported quotation: reject AI output.
+
+This establishes a user-reported returned response rejected by the source guard;
+it is not an authentication failure. The old implementation validated before
+saving, so no raw model output was retained for this attempt. Its exact quote,
+returned model ID and API timestamp cannot be reconstructed and are not invented.
+
+Repair: preserve every returned raw API response and request messages before
+validation; record a specific rejection and request one correction, keeping the
+same exact-quotation guard. Do not silently accept approximate quotations or
+mark analyst validation complete. Tests of this repair use synthetic transport.
