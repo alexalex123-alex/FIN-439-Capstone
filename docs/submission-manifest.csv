@@ -1,18 +1,18 @@
 evidence,local_inventory,required_final_location,status,final_url,actual_duration,timestamp_index,access_confirmation
-Repository,Entire package,GitHub repository URL,PENDING publication,,,,PENDING
-README,README.md,GitHub file URL,Local ready,,,,PENDING
-Environment,requirements.txt; .env.example,GitHub file URLs,Local ready,,,,PENDING
-Application,app.py; engine.py; legacy/,GitHub file URLs,Local ready,,,,PENDING
-AI component,ai_review.py:call_purdue; validate_review; review_evidence; app.py:integrated_report,GitHub file/function URLs,Purdue manual fallback and Alex review captured; GitHub publication pending,,,,PENDING
-Decision memo,docs/decision-memo.md,GitHub file URL,Attach same .md in Brightspace,,,,PENDING
-Validation,docs/validation-and-ai-use.md,GitHub file URL,Locked record incomplete,,,,PENDING
-Locked record,docs/locked-changed-input-record.md,Pre-run GitHub commit and post-run result URLs,Human prediction and publication pending,,,,PENDING
-Executed output,evidence/visible-output.json; evidence/visible-output.html,GitHub file URLs,Local ready,,,,PENDING
-Cross-component tests,tests/test_integration.py; evidence/cross-component-results.json,GitHub file URLs,Executed,,,,PENDING
-Reuse and provenance,docs/reuse-and-data.md; evidence/reuse-hashes.json,GitHub file URLs,Local ready,,,,PENDING
-Cold start,evidence/cold-start.json; evidence/app-preview.jpg,GitHub file URLs,Verification record included,,,,PENDING
-Launch post,docs/launch-post.md,GitHub file URL,Draft; publication optional,,,,PENDING
-Frozen checklist,docs/submission-manifest.md; evidence/package-status.json,GitHub file URLs,External evidence incomplete,,,,PENDING
+Repository,Entire package,GitHub repository URL,Public repository verified; post-run upload pending,https://github.com/alexalex123-alex/FIN-439-Capstone,,,"Anonymous access verified December 9, 2026"
+README,README.md,GitHub file URL,Local ready,https://github.com/alexalex123-alex/FIN-439-Capstone/blob/fde04112af2f1a887e726eecb2777061bdd234bb/README.md,,,Source commit verified; updated local records require post-run upload
+Environment,requirements.txt; .env.example,GitHub file URLs,Local ready,https://github.com/alexalex123-alex/FIN-439-Capstone/blob/fde04112af2f1a887e726eecb2777061bdd234bb/requirements.txt,,,Source commit verified; updated local records require post-run upload
+Application,app.py; engine.py; legacy/,GitHub file URLs,Local ready,https://github.com/alexalex123-alex/FIN-439-Capstone/blob/fde04112af2f1a887e726eecb2777061bdd234bb/app.py,,,Source commit verified; updated local records require post-run upload
+AI component,ai_review.py:call_purdue; validate_review; review_evidence; app.py:integrated_report,GitHub file/function URLs,Purdue manual fallback and Alex review captured; GitHub publication pending,https://github.com/alexalex123-alex/FIN-439-Capstone/blob/fde04112af2f1a887e726eecb2777061bdd234bb/ai_review.py,,,Source commit verified; updated local records require post-run upload
+Decision memo,docs/decision-memo.md,GitHub file URL,Attach same .md in Brightspace,https://github.com/alexalex123-alex/FIN-439-Capstone/blob/fde04112af2f1a887e726eecb2777061bdd234bb/docs/decision-memo.md,,,Source commit verified; updated local records require post-run upload
+Validation,docs/validation-and-ai-use.md,GitHub file URL,Locked record incomplete,https://github.com/alexalex123-alex/FIN-439-Capstone/blob/fde04112af2f1a887e726eecb2777061bdd234bb/docs/validation-and-ai-use.md,,,Source commit verified; updated local records require post-run upload
+Locked record,docs/locked-changed-input-record.md,Pre-run GitHub commit and post-run result URLs,Pre-run prediction verified; actual run and human comparison accepted; post-run result publication pending,https://github.com/alexalex123-alex/FIN-439-Capstone/blob/fde04112af2f1a887e726eecb2777061bdd234bb/docs/locked-prediction.json,,,PENDING
+Executed output,evidence/visible-output.json; evidence/visible-output.html,GitHub file URLs,Local ready,https://github.com/alexalex123-alex/FIN-439-Capstone/blob/fde04112af2f1a887e726eecb2777061bdd234bb/evidence/visible-output.json,,,Source commit verified; updated local records require post-run upload
+Cross-component tests,tests/test_integration.py; evidence/cross-component-results.json,GitHub file URLs,Executed,https://github.com/alexalex123-alex/FIN-439-Capstone/blob/fde04112af2f1a887e726eecb2777061bdd234bb/tests/test_integration.py,,,Source commit verified; updated local records require post-run upload
+Reuse and provenance,docs/reuse-and-data.md; evidence/reuse-hashes.json,GitHub file URLs,Local ready,https://github.com/alexalex123-alex/FIN-439-Capstone/blob/fde04112af2f1a887e726eecb2777061bdd234bb/docs/reuse-and-data.md,,,Source commit verified; updated local records require post-run upload
+Cold start,evidence/cold-start.json; evidence/app-preview.jpg,GitHub file URLs,Verification record included,https://github.com/alexalex123-alex/FIN-439-Capstone/blob/fde04112af2f1a887e726eecb2777061bdd234bb/evidence/cold-start.json,,,Source commit verified; updated local records require post-run upload
+Launch post,docs/launch-post.md,GitHub file URL,Draft; publication optional,https://github.com/alexalex123-alex/FIN-439-Capstone/blob/fde04112af2f1a887e726eecb2777061bdd234bb/docs/launch-post.md,,,Source commit verified; updated local records require post-run upload
+Frozen checklist,docs/submission-manifest.md; evidence/package-status.json,GitHub file URLs,External evidence incomplete,https://github.com/alexalex123-alex/FIN-439-Capstone/blob/fde04112af2f1a887e726eecb2777061bdd234bb/docs/submission-manifest.md,,,Source commit verified; updated local records require post-run upload
 Video 1 - Building with AI,Actual capstone recording,YouTube URL,PENDING; max 6:00; face; captions; public/unlisted; actual duration/index pending,,,,PENDING
 Transcript 1,docs/transcript-video-1.txt,GitHub file URL,PENDING actual recording and corrected transcript,,,,PENDING
 Video 2 - Technical overview,Actual capstone recording,YouTube URL,PENDING; max 10:00; face; captions; public/unlisted; actual duration/index pending,,,,PENDING

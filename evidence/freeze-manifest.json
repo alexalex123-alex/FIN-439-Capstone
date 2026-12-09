@@ -1,5 +1,5 @@
 {
-  "note": "December 9 local snapshot: actual Purdue API failure, manual output/challenge chain and Alex accepted disposition. Not a pre-run GitHub lock. Excludes itself.",
+  "note": "Post-run local snapshot December 9. Actual prediction lock: fde04112af2f1a887e726eecb2777061bdd234bb. Run and accepted AI-assisted comparison included; result publication pending. Manifest excludes itself.",
   "files": [
     {
       "file": ".env.example",
@@ -33,13 +33,13 @@
     },
     {
       "file": "docs/decision-memo.md",
-      "sha256": "64de8ab4a62ec31a2511e800911ea271d7bb9b3d073bab2610669c0ab98dfd87",
-      "bytes": 5112
+      "sha256": "41a2567757a9bbf6d6b9917c04f3ad99c9d2f8e9296f7338cc355cb6fb031aa7",
+      "bytes": 5642
     },
     {
       "file": "docs/finish-checklist.md",
-      "sha256": "a3e91d6c5c9fa0186c9b2b517a630da979d618ec9d30370951ef8a2f21fee3e5",
-      "bytes": 2787
+      "sha256": "b78a1aaa7b11454779c1c62da4901381e269eccd972c5f9e2ad60323f4c4b360",
+      "bytes": 2886
     },
     {
       "file": "docs/inherited-investment-data-card.md",
@@ -53,8 +53,13 @@
     },
     {
       "file": "docs/locked-changed-input-record.md",
-      "sha256": "18f30f93321184505e1f93370762983248603453551eebc75794c568edc040eb",
-      "bytes": 3460
+      "sha256": "ea877a941906713a5ea364acc8f81e84608da8746dfabdb1e83ec44f8423ada5",
+      "bytes": 5099
+    },
+    {
+      "file": "docs/locked-prediction.json",
+      "sha256": "17fd8e8551d2d73562290196919cdc370d53a006bc99971a069ef42a70bd1390",
+      "bytes": 861
     },
     {
       "file": "docs/purdue-manual-validation.md",
@@ -68,18 +73,18 @@
     },
     {
       "file": "docs/submission-manifest.csv",
-      "sha256": "28ba0955a54bd8ecbaedbcf0318e5d7b1079c959790f9098e5da86f04db34ea0",
-      "bytes": 2509
+      "sha256": "6fbd18e4aa7ee047b95daa52e4972124606ec3849a6789bf5fb55b991043b4a1",
+      "bytes": 4992
     },
     {
       "file": "docs/submission-manifest.md",
-      "sha256": "71d71caeab4b2f0808e0f49db03536a321bc752bbced8c42b8cb6ed1a90ffd1a",
-      "bytes": 5796
+      "sha256": "5c23fcd1d20eb968bb63398ee78627a830f5aab597296583b4a81a7b625d555a",
+      "bytes": 6976
     },
     {
       "file": "docs/validation-and-ai-use.md",
-      "sha256": "4ba210f3370553141268d93785c2c13f83757f594281a61c61b595c2d3f2e805",
-      "bytes": 9208
+      "sha256": "a5db7e66aab9cc1328bb9bb0c775471011c41af684d092ad67c2c10b6fbb2a90",
+      "bytes": 10033
     },
     {
       "file": "docs/video-scripts.md",
@@ -132,14 +137,24 @@
       "bytes": 2389
     },
     {
+      "file": "evidence/locked-result.json",
+      "sha256": "2dfebc81b0863e79fa4ab6bd23c351ebfb249ee2f3c79f6812d299c237f68970",
+      "bytes": 19820
+    },
+    {
       "file": "evidence/manual-ai-review.json",
       "sha256": "7edb5881055f96256843e891f2f11b362fa05d597f363f0ed7b3c9bf36b67623",
       "bytes": 4159
     },
     {
       "file": "evidence/package-status.json",
-      "sha256": "d6e8d9dc832a89c15cb72b67d3431bb9a98fd9d29335a2aa226ae0437c559c65",
-      "bytes": 2095
+      "sha256": "562a78f048c6fa0806a038f6d109f91353d1990625efc9452875028d0af98f19",
+      "bytes": 2094
+    },
+    {
+      "file": "evidence/publication-check.json",
+      "sha256": "dcd75884d99845aaa3df15233a9cde26c696f9935bb09cccd937fc1bef3288e3",
+      "bytes": 471
     },
     {
       "file": "evidence/purdue-access-check.txt",
@@ -323,8 +338,8 @@
     },
     {
       "file": "README.md",
-      "sha256": "f74f129e48c24d60eb443c81c8963142f4e708fef455e5906b7087632841b04f",
-      "bytes": 6017
+      "sha256": "878a14a4859e10e40be119573500a3a269da4c2f024f01e91a3d8dbf8cf6537d",
+      "bytes": 6231
     },
     {
       "file": "requirements.txt",

@@ -1,6 +1,6 @@
 # Capstone submission manifest — local preparation copy
 
-**Status: prepared locally; not yet published or submitted.** Alex reviewed and adopted the two-part decision on December 8, 2026. Source, data, executed output and written artifacts are included. Actual Purdue manual-fallback evidence and Alex's review disposition are captured. The locked human experiment and capstone recordings remain incomplete.
+**Status: prepared locally; not yet published or submitted.** Alex reviewed and adopted the two-part decision on December 8, 2026. Source, data, executed output and written artifacts are included. Actual Purdue manual-fallback evidence and Alex's review disposition are captured. The locked human experiment is executed and Alex accepted its post-run comparison. Updated result publication and capstone recordings remain incomplete.
 
 Course requirements: [capstone](https://github.com/CinderZhang/FIN43900-Fall2026/blob/main/projects/capstone-integrated-financial-analysis-system.md), [checklist](https://github.com/CinderZhang/FIN43900-Fall2026/blob/main/projects/major-project-student-checklist.md). Points and enforced deadline must be read from the Brightspace header.
 
@@ -38,7 +38,8 @@ Course requirements: [capstone](https://github.com/CinderZhang/FIN43900-Fall2026
 - [x] Actual AI prompt/output and documented governance-inference challenge preserved; synthetic examples separately labeled and course-route gap disclosed.
 - [x] Analyst reviewed and adopted the two-part decision.
 - [x] Actual API failure, documented Purdue manual prompt/output/challenge chain, and Alex's accepted review disposition captured; instructor assessment remains separate.
-- [ ] Human AI-off prediction published to GitHub before the run; actual result and comparison retained.
+- [x] Human AI-off prediction published to GitHub before the run; actual result and Alex-accepted AI-assisted comparison retained locally.
+- [ ] Post-run result and completed records uploaded in a new commit.
 - [ ] Three real capstone videos within the exact limits, face visible, Video 3 opening live.
 - [ ] Actual corrected transcripts, captions enabled/checked, titles/durations and timestamp indices complete.
 - [ ] Every final location is GitHub except YouTube videos; repository and videos accessible to instructor logged out.
@@ -47,3 +48,12 @@ Course requirements: [capstone](https://github.com/CinderZhang/FIN43900-Fall2026
 - [ ] Same required Markdown files attached in Brightspace; successful receipt saved.
 
 Edition A/B and research evolution are excluded from capstone submission. Deployment and launch-post publication are optional. Existing Project 1/2 video links are not capstone recordings and have not been substituted.
+
+## Verified GitHub lock and new post-run upload
+
+- [Public repository](https://github.com/alexalex123-alex/FIN-439-Capstone); anonymous access verified December 9.
+- [Immutable pre-run commit](https://github.com/alexalex123-alex/FIN-439-Capstone/commit/fde04112af2f1a887e726eecb2777061bdd234bb).
+- [Published unchanged prediction](https://github.com/alexalex123-alex/FIN-439-Capstone/blob/fde04112af2f1a887e726eecb2777061bdd234bb/docs/locked-prediction.json).
+- [Published engine matching the prediction hash](https://github.com/alexalex123-alex/FIN-439-Capstone/blob/fde04112af2f1a887e726eecb2777061bdd234bb/engine.py).
+- The one changed-input experiment ran after remote verification. Alex accepted the post-run comparison.
+- `evidence/locked-result.json` and the updated local records still need a NEW upload commit. The earlier inventory's pending locations should be replaced with the final published links after that upload. No post-run commit URL or video access is invented.

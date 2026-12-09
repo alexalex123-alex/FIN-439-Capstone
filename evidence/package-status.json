@@ -34,7 +34,7 @@
     },
     {
       "name": "Human AI-off pre-run GitHub lock and comparison",
-      "passed": false,
+      "passed": true,
       "detail": "See docs/locked-changed-input-record.md; no retroactive claim."
     },
     {

@@ -1,0 +1,588 @@
+{
+  "pre_run_github_commit": "fde04112af2f1a887e726eecb2777061bdd234bb",
+  "prediction_url": "https://raw.githubusercontent.com/alexalex123-alex/FIN-439-Capstone/fde04112af2f1a887e726eecb2777061bdd234bb/docs/locked-prediction.json",
+  "remote_verified_utc": "2026-12-09T18:26:14.385454+00:00",
+  "run_utc": "2026-12-09T18:26:14.470414+00:00",
+  "prediction": {
+    "author": "Alex Schwanke 0035844070",
+    "authorship": "Human AI-off attestation; not independently verified",
+    "prepared_utc": "2026-12-09T18:17:16.323812+00:00",
+    "input": "requested_sleeve",
+    "old": 0.05,
+    "new": 0.02,
+    "units": "fraction of total portfolio",
+    "expected_direction": "I do think it will affect the valuation because a decreased weight in AAPL will decrease the risk and possibly meet the risk parameters. I think the allocation screen will accept 0%, and I do think the final recommendation will changer",
+    "reasoning": "I answered that in the previous question mostly, but my belief hinges on whether the other assets bring the portfolio risk down enough for AAPL to be viable in this portfolio and I am uncertain that they will",
+    "engine_sha256": "ca458be28680a12b60ebd8f79846bc3837f50329c8123889e9d70ae4667d0f97"
+  },
+  "before": {
+    "build_date": "2026-12-08",
+    "mode": "Historical research replay; no live prices",
+    "inputs": {
+      "price": 270.37,
+      "wacc": 0.08942876520867743,
+      "requested_sleeve": 0.05,
+      "loss_budget": 0.01,
+      "issuer_cap": 0.08,
+      "aapl_vol_assumption": 0.35,
+      "max_source_gap_days": 31
+    },
+    "corporate_as_of": "2025-10-31",
+    "portfolio_last_return": "2026-10-31",
+    "corporate_cases": {
+      "low": {
+        "value": 71.7630087919282,
+        "wacc": 0.105,
+        "year5_fcff_usd_m": 104210.48818255604
+      },
+      "base": {
+        "value": 134.80289278349022,
+        "wacc": 0.08942876520867743,
+        "year5_fcff_usd_m": 151841.1748215031
+      },
+      "high": {
+        "value": 204.90404702295322,
+        "wacc": 0.078,
+        "year5_fcff_usd_m": 174146.71340241114
+      }
+    },
+    "entry_review_price": 71.7630087919282,
+    "downside_fraction": 0.7345748093652099,
+    "valuation_convergence_proxy": -0.1299421250720909,
+    "corporate_entry_gate": false,
+    "core": {
+      "config": {
+        "target": 0.055,
+        "reserve": 0.03,
+        "risk_limit": 0.08,
+        "cost_bps": 25.0,
+        "equity_haircut": 0.0,
+        "last_36": false,
+        "turnover_limit": 0.2
+      },
+      "assets": [
+        {
+          "name": "BIL",
+          "return_type": "estimate",
+          "volatility": 0.004872213111680962,
+          "reserve": true,
+          "return": 0.036671487829486704
+        },
+        {
+          "name": "IEF",
+          "return_type": "estimate",
+          "volatility": 0.07788791474350487,
+          "reserve": false,
+          "return": -0.010805925224792469
+        },
+        {
+          "name": "LQD",
+          "return_type": "estimate",
+          "volatility": 0.09851489164474042,
+          "reserve": false,
+          "return": -0.004150366528382587
+        },
+        {
+          "name": "VT",
+          "return_type": "estimate",
+          "volatility": 0.14839777034225413,
+          "reserve": false,
+          "return": 0.10546768877931748
+        }
+      ],
+      "observations": 60,
+      "first_return": "2021-11-30",
+      "last_return": "2026-10-31",
+      "baselines": {
+        "Equal weight": {
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ],
+          "gross_return": 0.03179572121390728,
+          "net_return": 0.02929572121390728,
+          "volatility": 0.07493273495460241,
+          "turnover_proxy": 0.5,
+          "rules": {
+            "fully funded / long only": true,
+            "net return proxy >= target": false,
+            "BIL reserve >= minimum": true,
+            "estimated annual volatility <= proposed limit": true,
+            "single rebalance turnover proxy <= limit": false
+          },
+          "modeled_pass": false,
+          "failures": [
+            "net return proxy >= target",
+            "single rebalance turnover proxy <= limit"
+          ],
+          "adoption_verdict": "FAIL \u2014 governance and mandate evidence incomplete"
+        },
+        "Inverse volatility": {
+          "weights": [
+            0.8734822964375067,
+            0.05463995167336163,
+            0.04319947803293582,
+            0.028678273856195813
+          ],
+          "gross_return": 0.03428679776513331,
+          "net_return": 0.03178679776513331,
+          "volatility": 0.013556257957397866,
+          "turnover_proxy": 0.27132172614380423,
+          "rules": {
+            "fully funded / long only": true,
+            "net return proxy >= target": false,
+            "BIL reserve >= minimum": true,
+            "estimated annual volatility <= proposed limit": true,
+            "single rebalance turnover proxy <= limit": false
+          },
+          "modeled_pass": false,
+          "failures": [
+            "net return proxy >= target",
+            "single rebalance turnover proxy <= limit"
+          ],
+          "adoption_verdict": "FAIL \u2014 governance and mandate evidence incomplete"
+        },
+        "60/40 benchmark": {
+          "weights": [
+            0,
+            0,
+            0.4,
+            0.6
+          ],
+          "gross_return": 0.061620466656237445,
+          "net_return": 0.05912046665623744,
+          "volatility": 0.12230495679399611,
+          "turnover_proxy": 0.7,
+          "rules": {
+            "fully funded / long only": true,
+            "net return proxy >= target": true,
+            "BIL reserve >= minimum": false,
+            "estimated annual volatility <= proposed limit": false,
+            "single rebalance turnover proxy <= limit": false
+          },
+          "modeled_pass": false,
+          "failures": [
+            "BIL reserve >= minimum",
+            "estimated annual volatility <= proposed limit",
+            "single rebalance turnover proxy <= limit"
+          ],
+          "adoption_verdict": "FAIL \u2014 governance and mandate evidence incomplete"
+        }
+      },
+      "constrained": {
+        "weights": [
+          0.65,
+          0.0,
+          0.0,
+          0.35
+        ],
+        "gross_return": 0.06075015816192747,
+        "net_return": 0.05825015816192747,
+        "volatility": 0.05282636652007262,
+        "turnover_proxy": 0.04999999999999996,
+        "rules": {
+          "fully funded / long only": true,
+          "net return proxy >= target": true,
+          "BIL reserve >= minimum": true,
+          "estimated annual volatility <= proposed limit": true,
+          "single rebalance turnover proxy <= limit": true
+        },
+        "modeled_pass": true,
+        "failures": [],
+        "adoption_verdict": "FAIL \u2014 governance and mandate evidence incomplete"
+      }
+    },
+    "candidates": [
+      {
+        "aapl_weight": 0.0,
+        "core_weights": [
+          0.65,
+          0.0,
+          0.0,
+          0.35
+        ],
+        "rules": {
+          "corporate entry gate": true,
+          "issuer cap": true,
+          "BIL reserve": true,
+          "volatility upper bound": true,
+          "net return proxy": true,
+          "AAPL modeled loss budget": true,
+          "turnover": true
+        },
+        "net_return_proxy": 0.05825015816192747,
+        "volatility_upper_bound": 0.05282636652007262,
+        "modeled_aapl_loss": 0.0
+      },
+      {
+        "aapl_weight": 0.005,
+        "core_weights": [
+          0.64675,
+          0.0,
+          0.0,
+          0.34825
+        ],
+        "rules": {
+          "corporate entry gate": false,
+          "issuer cap": true,
+          "BIL reserve": true,
+          "volatility upper bound": true,
+          "net return proxy": true,
+          "AAPL modeled loss budget": true,
+          "turnover": true
+        },
+        "net_return_proxy": 0.057296696745757374,
+        "volatility_upper_bound": 0.05431223468747226,
+        "modeled_aapl_loss": 0.0036728740468260496
+      },
+      {
+        "aapl_weight": 0.01,
+        "core_weights": [
+          0.6435,
+          0.0,
+          0.0,
+          0.3465
+        ],
+        "rules": {
+          "corporate entry gate": false,
+          "issuer cap": true,
+          "BIL reserve": true,
+          "volatility upper bound": true,
+          "net return proxy": true,
+          "AAPL modeled loss budget": true,
+          "turnover": true
+        },
+        "net_return_proxy": 0.05634323532958728,
+        "volatility_upper_bound": 0.0557981028548719,
+        "modeled_aapl_loss": 0.007345748093652099
+      }
+    ],
+    "research_allocation": {
+      "aapl_weight": 0.0,
+      "core_weights": [
+        0.65,
+        0.0,
+        0.0,
+        0.35
+      ],
+      "rules": {
+        "corporate entry gate": true,
+        "issuer cap": true,
+        "BIL reserve": true,
+        "volatility upper bound": true,
+        "net return proxy": true,
+        "AAPL modeled loss budget": true,
+        "turnover": true
+      },
+      "net_return_proxy": 0.05825015816192747,
+      "volatility_upper_bound": 0.05282636652007262,
+      "modeled_aapl_loss": 0.0
+    },
+    "integrity": {
+      "date_compatibility": false,
+      "market_price_matches_corporate_anchor": true,
+      "source_gap_days": 365,
+      "source_gap_tolerance_days": 31
+    },
+    "live_aapl_weight": 0.0,
+    "action": "DEFER new AAPL allocation; 0% live capital; paper research only",
+    "system_recommendation": "REVISE before decision use",
+    "blockers": [
+      "Inherited corporate and portfolio evidence dates differ.",
+      "Northbridge mandate approvals and price-download receipts remain incomplete.",
+      "Validated Purdue manual review retains the incomplete-mandate live-adoption blocker.",
+      "Human AI-off prediction, pre-run GitHub lock, and recordings are outstanding."
+    ]
+  },
+  "after": {
+    "build_date": "2026-12-08",
+    "mode": "Historical research replay; no live prices",
+    "inputs": {
+      "price": 270.37,
+      "wacc": 0.08942876520867743,
+      "requested_sleeve": 0.02,
+      "loss_budget": 0.01,
+      "issuer_cap": 0.08,
+      "aapl_vol_assumption": 0.35,
+      "max_source_gap_days": 31
+    },
+    "corporate_as_of": "2025-10-31",
+    "portfolio_last_return": "2026-10-31",
+    "corporate_cases": {
+      "low": {
+        "value": 71.7630087919282,
+        "wacc": 0.105,
+        "year5_fcff_usd_m": 104210.48818255604
+      },
+      "base": {
+        "value": 134.80289278349022,
+        "wacc": 0.08942876520867743,
+        "year5_fcff_usd_m": 151841.1748215031
+      },
+      "high": {
+        "value": 204.90404702295322,
+        "wacc": 0.078,
+        "year5_fcff_usd_m": 174146.71340241114
+      }
+    },
+    "entry_review_price": 71.7630087919282,
+    "downside_fraction": 0.7345748093652099,
+    "valuation_convergence_proxy": -0.1299421250720909,
+    "corporate_entry_gate": false,
+    "core": {
+      "config": {
+        "target": 0.055,
+        "reserve": 0.03,
+        "risk_limit": 0.08,
+        "cost_bps": 25.0,
+        "equity_haircut": 0.0,
+        "last_36": false,
+        "turnover_limit": 0.2
+      },
+      "assets": [
+        {
+          "name": "BIL",
+          "return_type": "estimate",
+          "volatility": 0.004872213111680962,
+          "reserve": true,
+          "return": 0.036671487829486704
+        },
+        {
+          "name": "IEF",
+          "return_type": "estimate",
+          "volatility": 0.07788791474350487,
+          "reserve": false,
+          "return": -0.010805925224792469
+        },
+        {
+          "name": "LQD",
+          "return_type": "estimate",
+          "volatility": 0.09851489164474042,
+          "reserve": false,
+          "return": -0.004150366528382587
+        },
+        {
+          "name": "VT",
+          "return_type": "estimate",
+          "volatility": 0.14839777034225413,
+          "reserve": false,
+          "return": 0.10546768877931748
+        }
+      ],
+      "observations": 60,
+      "first_return": "2021-11-30",
+      "last_return": "2026-10-31",
+      "baselines": {
+        "Equal weight": {
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ],
+          "gross_return": 0.03179572121390728,
+          "net_return": 0.02929572121390728,
+          "volatility": 0.07493273495460241,
+          "turnover_proxy": 0.5,
+          "rules": {
+            "fully funded / long only": true,
+            "net return proxy >= target": false,
+            "BIL reserve >= minimum": true,
+            "estimated annual volatility <= proposed limit": true,
+            "single rebalance turnover proxy <= limit": false
+          },
+          "modeled_pass": false,
+          "failures": [
+            "net return proxy >= target",
+            "single rebalance turnover proxy <= limit"
+          ],
+          "adoption_verdict": "FAIL \u2014 governance and mandate evidence incomplete"
+        },
+        "Inverse volatility": {
+          "weights": [
+            0.8734822964375067,
+            0.05463995167336163,
+            0.04319947803293582,
+            0.028678273856195813
+          ],
+          "gross_return": 0.03428679776513331,
+          "net_return": 0.03178679776513331,
+          "volatility": 0.013556257957397866,
+          "turnover_proxy": 0.27132172614380423,
+          "rules": {
+            "fully funded / long only": true,
+            "net return proxy >= target": false,
+            "BIL reserve >= minimum": true,
+            "estimated annual volatility <= proposed limit": true,
+            "single rebalance turnover proxy <= limit": false
+          },
+          "modeled_pass": false,
+          "failures": [
+            "net return proxy >= target",
+            "single rebalance turnover proxy <= limit"
+          ],
+          "adoption_verdict": "FAIL \u2014 governance and mandate evidence incomplete"
+        },
+        "60/40 benchmark": {
+          "weights": [
+            0,
+            0,
+            0.4,
+            0.6
+          ],
+          "gross_return": 0.061620466656237445,
+          "net_return": 0.05912046665623744,
+          "volatility": 0.12230495679399611,
+          "turnover_proxy": 0.7,
+          "rules": {
+            "fully funded / long only": true,
+            "net return proxy >= target": true,
+            "BIL reserve >= minimum": false,
+            "estimated annual volatility <= proposed limit": false,
+            "single rebalance turnover proxy <= limit": false
+          },
+          "modeled_pass": false,
+          "failures": [
+            "BIL reserve >= minimum",
+            "estimated annual volatility <= proposed limit",
+            "single rebalance turnover proxy <= limit"
+          ],
+          "adoption_verdict": "FAIL \u2014 governance and mandate evidence incomplete"
+        }
+      },
+      "constrained": {
+        "weights": [
+          0.65,
+          0.0,
+          0.0,
+          0.35
+        ],
+        "gross_return": 0.06075015816192747,
+        "net_return": 0.05825015816192747,
+        "volatility": 0.05282636652007262,
+        "turnover_proxy": 0.04999999999999996,
+        "rules": {
+          "fully funded / long only": true,
+          "net return proxy >= target": true,
+          "BIL reserve >= minimum": true,
+          "estimated annual volatility <= proposed limit": true,
+          "single rebalance turnover proxy <= limit": true
+        },
+        "modeled_pass": true,
+        "failures": [],
+        "adoption_verdict": "FAIL \u2014 governance and mandate evidence incomplete"
+      }
+    },
+    "candidates": [
+      {
+        "aapl_weight": 0.0,
+        "core_weights": [
+          0.65,
+          0.0,
+          0.0,
+          0.35
+        ],
+        "rules": {
+          "corporate entry gate": true,
+          "issuer cap": true,
+          "BIL reserve": true,
+          "volatility upper bound": true,
+          "net return proxy": true,
+          "AAPL modeled loss budget": true,
+          "turnover": true
+        },
+        "net_return_proxy": 0.05825015816192747,
+        "volatility_upper_bound": 0.05282636652007262,
+        "modeled_aapl_loss": 0.0
+      },
+      {
+        "aapl_weight": 0.005,
+        "core_weights": [
+          0.64675,
+          0.0,
+          0.0,
+          0.34825
+        ],
+        "rules": {
+          "corporate entry gate": false,
+          "issuer cap": true,
+          "BIL reserve": true,
+          "volatility upper bound": true,
+          "net return proxy": true,
+          "AAPL modeled loss budget": true,
+          "turnover": true
+        },
+        "net_return_proxy": 0.057296696745757374,
+        "volatility_upper_bound": 0.05431223468747226,
+        "modeled_aapl_loss": 0.0036728740468260496
+      },
+      {
+        "aapl_weight": 0.01,
+        "core_weights": [
+          0.6435,
+          0.0,
+          0.0,
+          0.3465
+        ],
+        "rules": {
+          "corporate entry gate": false,
+          "issuer cap": true,
+          "BIL reserve": true,
+          "volatility upper bound": true,
+          "net return proxy": true,
+          "AAPL modeled loss budget": true,
+          "turnover": true
+        },
+        "net_return_proxy": 0.05634323532958728,
+        "volatility_upper_bound": 0.0557981028548719,
+        "modeled_aapl_loss": 0.007345748093652099
+      }
+    ],
+    "research_allocation": {
+      "aapl_weight": 0.0,
+      "core_weights": [
+        0.65,
+        0.0,
+        0.0,
+        0.35
+      ],
+      "rules": {
+        "corporate entry gate": true,
+        "issuer cap": true,
+        "BIL reserve": true,
+        "volatility upper bound": true,
+        "net return proxy": true,
+        "AAPL modeled loss budget": true,
+        "turnover": true
+      },
+      "net_return_proxy": 0.05825015816192747,
+      "volatility_upper_bound": 0.05282636652007262,
+      "modeled_aapl_loss": 0.0
+    },
+    "integrity": {
+      "date_compatibility": false,
+      "market_price_matches_corporate_anchor": true,
+      "source_gap_days": 365,
+      "source_gap_tolerance_days": 31
+    },
+    "live_aapl_weight": 0.0,
+    "action": "DEFER new AAPL allocation; 0% live capital; paper research only",
+    "system_recommendation": "REVISE before decision use",
+    "blockers": [
+      "Inherited corporate and portfolio evidence dates differ.",
+      "Northbridge mandate approvals and price-download receipts remain incomplete.",
+      "Validated Purdue manual review retains the incomplete-mandate live-adoption blocker.",
+      "Human AI-off prediction, pre-run GitHub lock, and recordings are outstanding."
+    ]
+  },
+  "human_review_required": "Add actual direction, expected-v-actual, decision effect and diagnosis to docs/locked-changed-input-record.md.",
+  "human_comparison_completed": true,
+  "human_comparison_review": {
+    "date": "2026-12-09",
+    "exact_reply": "I accept this comparison and diagnosis",
+    "authorship": "AI-assisted post-run comparison explicitly accepted by Alex; original human prediction unchanged",
+    "disposition": "0% acceptance prediction matched; valuation/recommendation effects did not occur; requested weight does not change corporate valuation or remove the failed entry gate."
+  }
+}
