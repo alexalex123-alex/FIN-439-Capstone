@@ -1,0 +1,58 @@
+Video 1 — supplied recording transcript
+Source: video-links-and-transcripts.pdf, provided by Alex.
+Status: faithful text extraction; substantive transcription errors still require comparison with audio. No corrections or missing speech have been invented.
+Video: https://youtu.be/-jeuw176sOM
+
+I used Open AI for the codex for integration, calculations, testing, and drafts, and using the
+Purdue Studio.
+Alexander James Schwanke 0 minutes 15 seconds
+review, but the analysis and decisions are mine. This is investment advice. So this capstone, it
+connects my earlier Apple Corporate Finance project with my Northridge Investment
+Management project that I did in the second-half of the course. So first I need this.
+Alexander James Schwanke 0 minutes 38 seconds
+So here, so Codex helped me connect these. I did.
+Alexander James Schwanke 0 minutes 47 seconds
+projects. And so the corporate project supplies Apple's operating forecast and valuation. The
+investment project supplies the constrained portfolio and its policy checks. The original
+numerical engines are preserved and everything's the same within those. And the capstone adds a
+connection in between them.
+Alexander James Schwanke 1 minute 7 seconds
+This.
+Alexander James Schwanke 1 minute 13 seconds
+No.
+Alexander James Schwanke 1 minute 15 seconds
+The corporate model passes an entry threshold and a downside estimate into the allocation
+screen. The investment screen uses those inputs to evaluate a proposed apple allocation. This
+makes the connection material asking for an allocation is not guaranteed that the system accepts
+it. And Codex helped me improve this adapter and the test.
+Alexander James Schwanke 1 minute 34 seconds
+while, but the financial calculations are still real.
+Alexander James Schwanke 1 minute 43 seconds
+Exploding.
+Alexander James Schwanke 2 minutes 5 seconds
+So.
+Alexander James Schwanke 2 minutes 7 seconds
+So.
+Alexander James Schwanke 2 minutes 38 seconds
+So, whenever I my API attempt returned H2P 400, I think, so Codex used my signed in produce
+studio session to complete the documented manual protocol, and so the original response made
+two kinds of mistakes. Its quotation did not exactly match the source, and it claimed that the
+corporate and investment projects weren't appear.
+Alexander James Schwanke 2 minutes 57 seconds
+inherently incompatible. Codex challenge those claims and an unscored description of the
+corporate model as having a zero growth objective. Your original responses and correction
+prompts were preserved.
+
+Alexander James Schwanke 3 minutes 18 seconds
+So, I reviewed and accepted this position. The projects can support useful research and
+integration, but incomplete mandate evidence still prevents live adoption. The final response to
+isolation wording applies to the inherited files, not the capstone work and adapted.
+Alexander James Schwanke 3 minutes 43 seconds
+So, this card checks the response structure source and any exact quotations. The same use also
+bounds to its prompt. These checks can reject the fabricated evidence, but an exact quotation, the
+termination is correct. So, here I was just logging into PowerShell, and then here I was testing.
+Alexander James Schwanke 4 minutes 3 seconds
+Say, like integration of valid inputs, fabricated quotations, prompt mismatches, and a bunch of
+other stuff, and ran 14 tests in.97 seconds. OK, so everything ran.
+Alexander James Schwanke 4 minutes 18 seconds
+Alright, so...

@@ -1,0 +1,405 @@
+{
+  "note": "December 10 transcript/manifest update. Caption/content/face/live-opening checks and final upload remain pending. Excludes itself.",
+  "files": [
+    {
+      "file": ".env.example",
+      "sha256": "bd94ea097cb5e43f140e6fa030f394de970106e0c2493d7f24afe595453b04f6",
+      "bytes": 117
+    },
+    {
+      "file": ".gitignore",
+      "sha256": "1eb64d428a243e397dc69b9a3769020388c0dcd18d0559bd0a2d241a269b8674",
+      "bytes": 37
+    },
+    {
+      "file": "ai_review.py",
+      "sha256": "58c411e029f1fd04bcc851f0359199eee143eb6bbf0aeb21bd18fbe2de985662",
+      "bytes": 8190
+    },
+    {
+      "file": "app.py",
+      "sha256": "54a126bceb24df86042564ee4a1f09412150aa8f379ebecb49bc77526bb89ed0",
+      "bytes": 8713
+    },
+    {
+      "file": "data/review-sources.json",
+      "sha256": "f836ee8f75c60acf017feb0490003376cf9922e9a8643641905524093a09e21b",
+      "bytes": 10079
+    },
+    {
+      "file": "docs/ai-protocol.md",
+      "sha256": "00d56b82462339852203621487bc4400eb78c90075cf6c4b4ca17e4e2ea89a56",
+      "bytes": 7617
+    },
+    {
+      "file": "docs/decision-memo.md",
+      "sha256": "57d661518fdcd43bd63a1c37573b418bc786d5aea58125f1ebc7450018947112",
+      "bytes": 5699
+    },
+    {
+      "file": "docs/finish-checklist.md",
+      "sha256": "621065cf61d2377058be3dada115ada25f3d142006a6528b1373d56daccbf3d8",
+      "bytes": 1822
+    },
+    {
+      "file": "docs/inherited-investment-data-card.md",
+      "sha256": "239b82b3ddbecd06cc51c95ec9f63eb75f693188707c6b312c2722c5ceb0cddb",
+      "bytes": 3269
+    },
+    {
+      "file": "docs/launch-post.md",
+      "sha256": "a1e5d076018a43d490bf9d276fae1053ea7677ed91e9863667620671747519af",
+      "bytes": 5558
+    },
+    {
+      "file": "docs/locked-changed-input-record.md",
+      "sha256": "800effa85b8f1ad1a423e96b214e932a37a25fc9011a2d393134fc0ee8bef19d",
+      "bytes": 5215
+    },
+    {
+      "file": "docs/locked-prediction.json",
+      "sha256": "17fd8e8551d2d73562290196919cdc370d53a006bc99971a069ef42a70bd1390",
+      "bytes": 861
+    },
+    {
+      "file": "docs/purdue-manual-validation.md",
+      "sha256": "c9ae8b4b1724a5ad48a9d06b6256d59d9c55dadbfd44dd4ef027acb99f161212",
+      "bytes": 4111
+    },
+    {
+      "file": "docs/reuse-and-data.md",
+      "sha256": "d27a54ba0c6312a197ea8e24a17bdcb8f66a6081f6e4e31845b5265c511a141b",
+      "bytes": 3723
+    },
+    {
+      "file": "docs/submission-manifest.csv",
+      "sha256": "1473e168bb85f3205209527654933e72a93d4135dad702d1509620f6b1ac2225",
+      "bytes": 8640
+    },
+    {
+      "file": "docs/submission-manifest.md",
+      "sha256": "d2e7a7685d8019ce5ba222cb5dd9f1e71d3b9ca728195bdad8e97227580ad336",
+      "bytes": 9447
+    },
+    {
+      "file": "docs/transcript-review-notes.md",
+      "sha256": "e5e5661741bb0e42d75bb1c7ddef1e7f5681aef4bb7c4f0e37894793bcba4165",
+      "bytes": 2159
+    },
+    {
+      "file": "docs/transcript-video-1.txt",
+      "sha256": "89f68a530e1a1bcdc1d0ba4321e29ed7826d1b3babb65dc797806e15181e1905",
+      "bytes": 3511
+    },
+    {
+      "file": "docs/transcript-video-2.txt",
+      "sha256": "b60ebdc05d90e3ef5a9a3684d50ca9cd84b288beacd6c9f20bf5d18c1fa37302",
+      "bytes": 7854
+    },
+    {
+      "file": "docs/transcript-video-3.txt",
+      "sha256": "f067c27240ea416edfcc4f9875f802ebb561f4247b3d7fc3097336541d344064",
+      "bytes": 5447
+    },
+    {
+      "file": "docs/validation-and-ai-use.md",
+      "sha256": "7fe93baead5913d67134f49fc6837d011e762e28c092d166d62cfdcbb4eb3d08",
+      "bytes": 10830
+    },
+    {
+      "file": "docs/video-links-and-transcripts.pdf",
+      "sha256": "c1ea6d82eed16bd337f335b6969c6b716bcce63c7e6be065a8900b1ed3d79b5f",
+      "bytes": 105515
+    },
+    {
+      "file": "docs/video-scripts.md",
+      "sha256": "ceed1e3be9fd3c636101a730e24b16bdf189ec91d93029704ce711915bb41886",
+      "bytes": 5379
+    },
+    {
+      "file": "engine.py",
+      "sha256": "ca458be28680a12b60ebd8f79846bc3837f50329c8123889e9d70ae4667d0f97",
+      "bytes": 5756
+    },
+    {
+      "file": "evidence/ai-prompt.txt",
+      "sha256": "0fee1909330a843b25b2a6d40c914af7c402ed6193df209b0b2cf5a1b1415f41",
+      "bytes": 10715
+    },
+    {
+      "file": "evidence/analyst-decision-adoption.json",
+      "sha256": "c90a01ccdd1e68761af6bb52b3f09fecae4526e766110204a58b966cc348291f",
+      "bytes": 414
+    },
+    {
+      "file": "evidence/app-preview.jpg",
+      "sha256": "1598598f10c421563e7f53f5058b22b0bac6651ccdbf7bdf318c82c2a00ff8e8",
+      "bytes": 120512
+    },
+    {
+      "file": "evidence/codex-preparatory-review.json",
+      "sha256": "0bbf3b557a03fbb109dd2cc0f6d3b81efda159cd9373b6bf87eb9d06c3c90001",
+      "bytes": 1288
+    },
+    {
+      "file": "evidence/cold-start.json",
+      "sha256": "9be364ee1c5c9e23f2680fb2a4c90ec6b4cc0ff1638c655ae36b29b634c5ab79",
+      "bytes": 1612
+    },
+    {
+      "file": "evidence/corporate-test-log.txt",
+      "sha256": "0e135dfbdf10319ec3fdb39df3ee4a56e744e3b444212a53fccab8df0204f621",
+      "bytes": 1378
+    },
+    {
+      "file": "evidence/cross-component-results.json",
+      "sha256": "87a8e030d73451d6fca021031c6cd8f058a2fa58bc5c48ea57c012139e7025c9",
+      "bytes": 623
+    },
+    {
+      "file": "evidence/integration-test-log.txt",
+      "sha256": "b6ce69f76910bd60d817ea7e1988599efa0cafa5d6f25e9e1dd80dbef28f4b7e",
+      "bytes": 2389
+    },
+    {
+      "file": "evidence/locked-result.json",
+      "sha256": "2dfebc81b0863e79fa4ab6bd23c351ebfb249ee2f3c79f6812d299c237f68970",
+      "bytes": 19820
+    },
+    {
+      "file": "evidence/manual-ai-review.json",
+      "sha256": "7edb5881055f96256843e891f2f11b362fa05d597f363f0ed7b3c9bf36b67623",
+      "bytes": 4159
+    },
+    {
+      "file": "evidence/package-status.json",
+      "sha256": "2439009a402ee14ac02633b131836c91c21d5f38f3496a1c6930bc2e27bfcd0a",
+      "bytes": 2091
+    },
+    {
+      "file": "evidence/publication-check.json",
+      "sha256": "b44ee000d55d661b7a8b1d6d64d6a562d30437b82d3e0f9f1dab462802dbb654",
+      "bytes": 797
+    },
+    {
+      "file": "evidence/purdue-access-check.txt",
+      "sha256": "4fdd8f87c4baa439ee35d45dbbdf72c08fbc4b607eb440cabc2e2899c667997b",
+      "bytes": 133
+    },
+    {
+      "file": "evidence/purdue-http-error-20261209T180018020351.json",
+      "sha256": "1db3192598133d5a63198d514b1ed7a8b2144441fbfa37064662824e7cecd02a",
+      "bytes": 357
+    },
+    {
+      "file": "evidence/purdue-manual-challenge-2.txt",
+      "sha256": "4eac74dc5bdd79e6a05b5c8c7cb52ad2a4f73ddf3e542effb2f533c336b37104",
+      "bytes": 979
+    },
+    {
+      "file": "evidence/purdue-manual-challenge.txt",
+      "sha256": "d7bf60fea6be17003bff419a732b9fc6d3b2c8d741c285a30d60d9e13266b73c",
+      "bytes": 1033
+    },
+    {
+      "file": "evidence/purdue-manual-correction-1.txt",
+      "sha256": "6f8facf451dea0f5ff582a3d86c3aabbdba23b6c34897e5545622815488cc71a",
+      "bytes": 1754
+    },
+    {
+      "file": "evidence/purdue-manual-final.txt",
+      "sha256": "3d4022825245bfafcf3fd3e0cc2f78e58b078eb845182d53b89fbe738c01f7b1",
+      "bytes": 1857
+    },
+    {
+      "file": "evidence/purdue-manual-original.txt",
+      "sha256": "fbc26eb0b3051388b4555f00d5472db259d6cb52755532500eda5a36b5d47f6b",
+      "bytes": 1870
+    },
+    {
+      "file": "evidence/purdue-manual-review-record.json",
+      "sha256": "7edb5881055f96256843e891f2f11b362fa05d597f363f0ed7b3c9bf36b67623",
+      "bytes": 4159
+    },
+    {
+      "file": "evidence/reuse-hashes.json",
+      "sha256": "04abbc7412f69e3a582a5cc21c1bc778a91846af3066b5bdd76bad040a254cb7",
+      "bytes": 3725
+    },
+    {
+      "file": "evidence/synthetic-overbroad-review.json",
+      "sha256": "5d9828551b50cdbb7e4a91edaccec34ca94953987cee977e8373c528a7c08224",
+      "bytes": 1178
+    },
+    {
+      "file": "evidence/user-reported-purdue-rejection.txt",
+      "sha256": "c0764604b6742b36e5c394ea2c1645e11bc1fc48c10ccbbe6c603145e50da12f",
+      "bytes": 889
+    },
+    {
+      "file": "evidence/video-metadata-check.json",
+      "sha256": "1c6167ff1435b92a88f15e8b99cc1cf05bb60d2e6fd2cc763784c15914e4c00c",
+      "bytes": 1827
+    },
+    {
+      "file": "evidence/visible-output.html",
+      "sha256": "3ad2f1ef016691af0b4dea1b1c0f8128a6df9a3f704fc710205d5b411d3355aa",
+      "bytes": 20188
+    },
+    {
+      "file": "evidence/visible-output.json",
+      "sha256": "566d5aa5ce9a831b77988eec60229373e58c72d9a0300c180d006f181e516102",
+      "bytes": 10854
+    },
+    {
+      "file": "legacy/corporate/data/fact_ledger.json",
+      "sha256": "b1a685e74e8bdf45d07668850fc46f6e23b6678233435a19f81308f81d47deba",
+      "bytes": 29611
+    },
+    {
+      "file": "legacy/corporate/data/inputs.json",
+      "sha256": "1deec8f827956767cadbedb8605e4fa566dfea819ae5433fec60aba82e356da3",
+      "bytes": 3768
+    },
+    {
+      "file": "legacy/corporate/data/manual_ledger.json",
+      "sha256": "0aabef5acce6becee9711a4f327f2eebda09bf2f86a3cd7a77ee44f3669b9c3e",
+      "bytes": 7181
+    },
+    {
+      "file": "legacy/corporate/data/raw/AAPL_companyfacts.json",
+      "sha256": "73a86c6aedc31f77cac2ea4df5f80f0b3bd7e6eb58bb4e01444fbedf3afb9c43",
+      "bytes": 3789099
+    },
+    {
+      "file": "legacy/corporate/data/raw/AAPL_daily.json",
+      "sha256": "b933d09f8088614e7a6ee5cdf17bd07a91554672326b9efcc49c36e41065854f",
+      "bytes": 1405
+    },
+    {
+      "file": "legacy/corporate/data/raw/AAPL_prices.json",
+      "sha256": "d791045b2f92325647d0510a53c1ab4c33acfa5f3dc538d621c706c29adc18aa",
+      "bytes": 7753
+    },
+    {
+      "file": "legacy/corporate/data/raw/GOOGL_companyfacts.json",
+      "sha256": "a017f26ee88cb4a639d1c1ddb06d53b4afe22f0ac89cabec7cd67c88919fe1c5",
+      "bytes": 3164517
+    },
+    {
+      "file": "legacy/corporate/data/raw/GOOGL_prices.json",
+      "sha256": "ee68717bffd41fa0a31f6fc588d5c9579bf4b977dcbf0d630e9a012999cd4a04",
+      "bytes": 1402
+    },
+    {
+      "file": "legacy/corporate/data/raw/MSFT_companyfacts.json",
+      "sha256": "f8aae2965b20ad0df44bdf7ccbedf797d275b6b8dc030154a7a311361bb7246f",
+      "bytes": 4881196
+    },
+    {
+      "file": "legacy/corporate/data/raw/MSFT_prices.json",
+      "sha256": "216a9752d728e0b3d91cb4ff5c3c7f579254b37446017dc8ddf4c2bb15df0a23",
+      "bytes": 1420
+    },
+    {
+      "file": "legacy/corporate/data/raw/SPY_prices.json",
+      "sha256": "29cbcc71d8074be0f48644a7a9464dc6e6386ed42e63a939fb85d9049aef1e81",
+      "bytes": 7885
+    },
+    {
+      "file": "legacy/corporate/data/raw/treasury_oct2025.html",
+      "sha256": "13de4a8acb13d9ab862b55f8081a59196f16177b938cfef40d50737617fe6b6a",
+      "bytes": 258134
+    },
+    {
+      "file": "legacy/corporate/data/source_manifest.json",
+      "sha256": "faeb1c365dd7b6b1c21dc2cd3cc2d3d57535ca1862211f8e27d2fc3e4495ac6c",
+      "bytes": 2674
+    },
+    {
+      "file": "legacy/corporate/model.py",
+      "sha256": "004ebe2ce641c24a7b2fa0f6cebe2c76197d040404eb6cffabfabc21e7918efb",
+      "bytes": 14733
+    },
+    {
+      "file": "legacy/corporate/ORIGINAL-README.md",
+      "sha256": "8718e94bcb604dabc76d8017bbfcca0a6b21ccc440c10998dd260230d8e031cb",
+      "bytes": 5728
+    },
+    {
+      "file": "legacy/corporate/test_model.py",
+      "sha256": "66cb24a0a9d2ccf6f4d4f7a94d37afd4714d9aab75f8af14edbefefc5d96e3f1",
+      "bytes": 5207
+    },
+    {
+      "file": "legacy/investment/data/cpi-provenance.json",
+      "sha256": "78be5f6a96a8e855658952db022655c46fa2f585c8d8be7d85496270faa6672a",
+      "bytes": 347
+    },
+    {
+      "file": "legacy/investment/data/cpi-vintage.csv",
+      "sha256": "e17edb7f11b8717ddb569d5e91161e7f2372f4bff43028a8baa2772b34256edd",
+      "bytes": 17772
+    },
+    {
+      "file": "legacy/investment/ORIGINAL-README.md",
+      "sha256": "9b1817182e0938ae8981d4a6e27498db1c1497f30647775f92a0f2bdd3133c91",
+      "bytes": 4136
+    },
+    {
+      "file": "legacy/investment/portfolio.py",
+      "sha256": "f02c5720f64de3f39e72c4c7f24e1fe6fff8e05c742a870c8e62c1493a222bb3",
+      "bytes": 9779
+    },
+    {
+      "file": "legacy/investment/prices.csv",
+      "sha256": "1c8673b2fda28b8ba3245cfc3f4bd5108b290f0438f2f2c07da66abcc42739f2",
+      "bytes": 4144
+    },
+    {
+      "file": "legacy/investment/project2.py",
+      "sha256": "981619a8c4bc01274141d151e59e662a851760ef5d9fc900b2134e259b1aa8ed",
+      "bytes": 6252
+    },
+    {
+      "file": "locked_test.py",
+      "sha256": "d9cd866c82ca130bb5ba5bbf9c688f648a80bfb7ede268e5f34cbd056f177e5f",
+      "bytes": 4574
+    },
+    {
+      "file": "README.md",
+      "sha256": "f57e111be2d1ef0ab7e8cea3c71966d47165ca30740eefe975301c07fa719d27",
+      "bytes": 6837
+    },
+    {
+      "file": "requirements.txt",
+      "sha256": "c9f8c74f868b8fdd13d8eb101f54f3c048a9bd0389c3a9280ea275dc6349905b",
+      "bytes": 59
+    },
+    {
+      "file": "Run-Purdue-Review.ps1",
+      "sha256": "d4309548de2f77b116fab86ec1dab6c3933f1981b8e0830418fa36b36152957b",
+      "bytes": 562
+    },
+    {
+      "file": "Start-Capstone.cmd",
+      "sha256": "9a243823f1c87688dbbcd6e5862f3a853649c7182b8dfceb6885f9f424ad82f1",
+      "bytes": 40
+    },
+    {
+      "file": "tests/test_ai_api_capture.py",
+      "sha256": "cbad84145b5e9b2ad4ea30ad7392b18ce0ea1562032100f83f25a422c828525a",
+      "bytes": 4438
+    },
+    {
+      "file": "tests/test_integration.py",
+      "sha256": "be06ac8ba2fdeb0f0b59d0a7fba0fbda97fb7d87e29b786ad02f7a2975593eda",
+      "bytes": 4789
+    },
+    {
+      "file": "verify_package.py",
+      "sha256": "06b12a833019e967f339bc49f6195737523db2fdb51e56179472b2fcba192620",
+      "bytes": 4289
+    }
+  ]
+}

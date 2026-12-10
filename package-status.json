@@ -1,0 +1,66 @@
+{
+  "build_date": "2026-12-08",
+  "submission_complete": false,
+  "checks": [
+    {
+      "name": "Preserved legacy file hashes",
+      "passed": true,
+      "detail": "All preserved bytes match the reuse ledger."
+    },
+    {
+      "name": "Original corporate raw-source hashes",
+      "passed": true,
+      "detail": "All original snapshot hashes match."
+    },
+    {
+      "name": "Required local source and written files",
+      "passed": true,
+      "detail": "Present."
+    },
+    {
+      "name": "Analyst adopted decisions",
+      "passed": true,
+      "detail": "Direct review/adoption recorded; AI validation is separate."
+    },
+    {
+      "name": "AI guard",
+      "passed": true,
+      "detail": "Saved response passes schema, source quotation and prompt hash checks."
+    },
+    {
+      "name": "Required AI route and independent validation",
+      "passed": true,
+      "detail": "Purdue request or documented admissible failure/manual evidence AND analyst validation required."
+    },
+    {
+      "name": "Human AI-off pre-run GitHub lock and comparison",
+      "passed": true,
+      "detail": "See docs/locked-changed-input-record.md; no retroactive claim."
+    },
+    {
+      "name": "Actual Video 1 transcript",
+      "passed": true,
+      "detail": "Presence check only; verify against actual audio and YouTube captions."
+    },
+    {
+      "name": "Actual Video 2 transcript",
+      "passed": true,
+      "detail": "Presence check only; verify against actual audio and YouTube captions."
+    },
+    {
+      "name": "Actual Video 3 transcript",
+      "passed": true,
+      "detail": "Presence check only; verify against actual audio and YouTube captions."
+    },
+    {
+      "name": "GitHub and YouTube publication/access checks",
+      "passed": false,
+      "detail": "Actual final links, durations, timestamps, face/captions and logged-out access need human review."
+    },
+    {
+      "name": "Brightspace receipt",
+      "passed": false,
+      "detail": "No submission has been claimed."
+    }
+  ]
+}

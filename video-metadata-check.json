@@ -1,0 +1,44 @@
+{
+  "checked_date": "2026-12-10",
+  "method": "Anonymous YouTube watch-page title and lengthSeconds metadata; no authenticated session or media download.",
+  "videos": [
+    {
+      "id": "-jeuw176sOM",
+      "title": "439 Capstone vid1 - YouTube",
+      "duration_seconds": 267,
+      "metadata_fetched": true,
+      "note": "Metadata is not a face/caption/opening-frame verification.",
+      "video": 1,
+      "url": "https://youtu.be/-jeuw176sOM",
+      "duration": "4:27",
+      "limit": "6:00",
+      "timestamp_index": "00:00 AI disclosure; 00:47 reuse; 01:15 integration; 02:38 API/manual protocol; 03:43 guards; 04:03 tests"
+    },
+    {
+      "id": "_kVCFYu86H4",
+      "title": "439 capstone vid2 - YouTube",
+      "duration_seconds": 484,
+      "metadata_fetched": true,
+      "note": "Metadata is not a face/caption/opening-frame verification.",
+      "video": 2,
+      "url": "https://youtu.be/_kVCFYu86H4",
+      "duration": "8:04",
+      "limit": "10:00",
+      "timestamp_index": "00:47 startup; 01:25 corporate model; 02:24 investment model; 03:12 integration; 03:54 demo; 04:47 source dates; 05:22 tests; 06:13 AI; 06:58 locked experiment; 07:51 recommendation"
+    },
+    {
+      "id": "Yb8WFrvJot4",
+      "title": "439 Capstone vid3 - YouTube",
+      "duration_seconds": 311,
+      "metadata_fetched": true,
+      "note": "Metadata is not a face/caption/opening-frame verification.",
+      "video": 3,
+      "url": "https://youtu.be/Yb8WFrvJot4",
+      "duration": "5:11",
+      "limit": "8:00",
+      "timestamp_index": "00:18 disclosure/committee ask; 00:44 values; 01:29 integration; 02:17 demo; 02:52 evidence gap; 03:33 locked experiment; 03:58 limitations; 04:51 final ask"
+    }
+  ],
+  "limits_pass": true,
+  "captions_face_and_opening_verified": false
+}

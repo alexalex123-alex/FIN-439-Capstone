@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-10",
+  "repository_url": "https://github.com/alexalex123-alex/FIN-439-Capstone",
+  "repository_access_verified": true,
+  "verified_pre_run_commit": "fde04112af2f1a887e726eecb2777061bdd234bb",
+  "prediction_bytes_verified_before_run": true,
+  "post_run_result_published": true,
+  "access_verified": false,
+  "note": "Post-run upload verified December 9. Video metadata checked December 10. Caption/content/face/opening checks and Brightspace receipt remain pending.",
+  "verified_post_run_commit": "5088088822d46e97c7123e5a7f29cb80a9878d35",
+  "video_links_received": true,
+  "video_metadata_received": true,
+  "video_durations_within_limits": true,
+  "video_captions_verified": false,
+  "video_face_verified": false,
+  "video3_live_opening_verified": false
+}

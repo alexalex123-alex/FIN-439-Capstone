@@ -1,0 +1,144 @@
+Video 2 — supplied recording transcript
+Source: video-links-and-transcripts.pdf, provided by Alex.
+Status: faithful text extraction; substantive transcription errors still require comparison with audio. No corrections or missing speech have been invented.
+Video: https://youtu.be/_kVCFYu86H4
+
+Alright, so I used the open AI.
+Alexander James Schwanke 0 minutes 8 seconds
+So, I use a codecs for integration, calculation, testing, and drafts, and the OPA API key stuff. So,
+the analysis and the solution are still mine, and this is not investment advice. And this overview
+explains how to run the system and how the financial components connect and how I validated
+the output.
+Alexander James Schwanke 0 minutes 31 seconds
+So.
+Alexander James Schwanke 0 minutes 36 seconds
+Sure.
+Alexander James Schwanke 0 minutes 39 seconds
+So this this shows that everything's running.
+Alexander James Schwanke 0 minutes 47 seconds
+So this app runs locally using Python standard library. The saved research replay does not require
+package installation, network downloads, or an API key. The original corporate and investment
+engines are preserved in the legacy folder right here. The engine file connects them, and the app
+provides the interface and the evidence folder.
+Alexander James Schwanke 1 minute 9 seconds
+Right here.
+Alexander James Schwanke 1 minute 13 seconds
+So good.
+Alexander James Schwanke 1 minute 25 seconds
+So the corporate component forecasts five years of operating performance and free cash flow to
+the firm. It discounts those cash flows and terminal value and then brings enterprise value to
+common equity value. Financial amounts and shares are both interesting millions, so their
+quotient is dollar per share. The low base.
+Alexander James Schwanke 1 minute 43 seconds
+And high cases are approximately 71.76.
+Alexander James Schwanke 1 minute 48 seconds
+134.80 and 204.90. These are conditional scenarios.
+Alexander James Schwanke 1 minute 54 seconds
+Now probably is our confidence interval. The reference price is 270.37 from October 31.
+Alexander James Schwanke 2 minutes 3 seconds
+Current price is 341, so it's, you know, gone up a lot anyways. But so it shows new difference
+between my model. Anyways, so let's go to.
+Alexander James Schwanke 2 minutes 24 seconds
+So the inherited investment engine values portfolios against return reserve volatility and turnover
+screens and it's a default constraint research portfolio is 65%.
+Alexander James Schwanke 2 minutes 35 seconds
+
+BIL 35% Vt and the 0% IVF and OTV.
+Alexander James Schwanke 2 minutes 41 seconds
+It's annualized net return proxy is approximately 5.83% and with the annualized volatility is
+approximately 5.28%.
+Alexander James Schwanke 2 minutes 50 seconds
+These are estimates from historical monthly prices.
+Alexander James Schwanke 2 minutes 53 seconds
+And not forecast or evidence that the times five year objective will be achieved.
+Alexander James Schwanke 3 minutes 12 seconds
+Core value and downside becomes input to the investment side screen.
+Alexander James Schwanke 3 minutes 16 seconds
+The entry rule requires pricing no more than 80% of base value and no more than the lowest
+model base.
+Alexander James Schwanke 3 minutes 22 seconds
+The resulting of new threshold is.
+Alexander James Schwanke 3 minutes 27 seconds
+71.76 and close appleseave also faces an issuer cap reserve requirement.
+Alexander James Schwanke 3 minutes 32 seconds
+Downside loss by the turnover screen.
+Alexander James Schwanke 3 minutes 35 seconds
+So the assumed volatility is 35% the up and down assumes maximum positive correlation with
+cool, rather than claiming that Apple's covariance assessment.
+Alexander James Schwanke 3 minutes 44 seconds
+So the five year evaluation.
+Alexander James Schwanke 3 minutes 45 seconds
+Conversions. Proxy excludes dividends and is not expected. Is not expected total return forecast.
+Alexander James Schwanke 3 minutes 54 seconds
+So here's the default scenario of 270.37.
+Alexander James Schwanke 3 minutes 59 seconds
+And.
+Alexander James Schwanke 4 minutes 3 seconds
+So now.
+Alexander James Schwanke 4 minutes 17 seconds
+Sit there.
+Alexander James Schwanke 4 minutes 19 seconds
+Yeah. And so the $50 is just a software test, not like an observation that will kind of be fit for a
+long time.
+Alexander James Schwanke 4 minutes 27 seconds
+It demonstrates that a corporate input changes the downstream research allocation.
+Alexander James Schwanke 4 minutes 32 seconds
+
+Live use remains blocked by separate evidence and government concerns.
+Alexander James Schwanke 4 minutes 39 seconds
+This demonstration is predicted experiment.
+Alexander James Schwanke 4 minutes 47 seconds
+So the corporate evidence boundary is October 2025, where the portfolio pricing extension.
+Alexander James Schwanke 4 minutes 57 seconds
+That gap exceeds the proposed tolerance of 31 days. Combining those numbers is not established
+one decision. The system also exposes the contradiction.
+Alexander James Schwanke 5 minutes 7 seconds
+The core portfolio can pass its numerical screens while the corporate gate rejection proposed
+appleseave.
+Alexander James Schwanke 5 minutes 22 seconds
+This will say rank 14 test and 1.11 seconds and it'll and it all works.
+Alexander James Schwanke 5 minutes 28 seconds
+Then I will.
+Alexander James Schwanke 5 minutes 41 seconds
+Simply 7 seconds.
+Alexander James Schwanke 5 minutes 43 seconds
+And so the integration API test coverage, shared input failures, meaningful transmission between
+components, AI output guards, and web behavior.
+Alexander James Schwanke 5 minutes 50 seconds
+The preserve corporate cash cover, financial reconciliations, valuation boundaries and other
+numerical checks.
+Alexander James Schwanke 6 minutes 1 second
+Bye.
+Alexander James Schwanke 6 minutes 4 seconds
+All right, so this.
+Alexander James Schwanke 6 minutes 13 seconds
+Narrative evidence about scope and mandate authority does not calculate the valuation or
+authorized trade.
+Alexander James Schwanke 6 minutes 18 seconds
+The guard checks response structure, source identity and exact quotations and profiling.
+Alexander James Schwanke 6 minutes 23 seconds
+The checks cannot independently certify whether an interpretation follows from the evidence
+after an HTTP 400 API failure, the manual protocol captured the exact conf.
+Alexander James Schwanke 6 minutes 36 seconds
+Definitely supported mandate concerns and rejected the UNSPORTED incompatibility of both
+claims.
+Alexander James Schwanke 6 minutes 58 seconds
+
+After for the experiment, the utility verified the published condition 4 rather than changed the
+case.
+Alexander James Schwanke 7 minutes 4 seconds
+First, Apple allocation chain from 5% to 2%. I correctly predicted that the allocation screen with
+XM0 my expected valuation and recommendation changes did not occur did not occur.
+Alexander James Schwanke 7 minutes 15 seconds
+Requested portfolio weight is not input to the corporate evaluation. Corporate entry gate failed,
+so they accept allocation, portfolio risk and final recommendation stayed unchanged.
+Alexander James Schwanke 7 minutes 25 seconds
+My original prediction was preserved for post run comparison. Was AI assisted and I reviewed
+and accepted its diagnosis.
+Alexander James Schwanke 7 minutes 36 seconds
+So the system runs connection to existing cross projects and explosive disagreement, investing
+evidence passing software techs does not resolve incompatible dates on approved constraints and
+uncertain future returns or missing issuer.
+Alexander James Schwanke 7 minutes 51 seconds
+My action is to defer a new apple allocation and permit paper research only my committee
+recommendation is to revise the system for decisions. Thank you.
